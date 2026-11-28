@@ -17,3 +17,5 @@ Push to GitHub -> import in Vercel -> add ALL variables from `.env.example` (ser
 
 ## Still needs your credentials / not yet built
 Supabase project, Razorpay keys (test mode first), Razorpay webhook endpoint, admin dashboard, theme editor, profile/orders pages, reviews UI, gift finder, testimonials, story section.
+
+
