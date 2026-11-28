@@ -1,0 +1,8 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+:root{--c-ivory:#FAF7F0;--c-beige:#E8DCCB;--c-sage:#A3B18A;--c-forest:#344B3D;--c-butter:#F3DEA0;--c-mist:#B8CBD4;--c-cream:#FFFDF8;--f-head:'Cormorant Garamond';--f-body:'DM Sans'}
+html{scroll-behavior:smooth} body{@apply bg-ivory text-forest font-sans antialiased overflow-x-hidden}
+h1,h2,h3{@apply font-serif font-medium}
+.label{@apply text-xs uppercase tracking-[.2em]}
+.btn{@apply inline-flex items-center justify-center rounded-full bg-forest text-cream px-6 py-3 text-sm transition hover:opacity-90 active:scale-95 disabled:opacity-40}
+.btn-ghost{@apply inline-flex items-center justify-center rounded-full bg-transparent text-forest border border-forest px-6 py-3 text-sm transition hover:bg-forest hover:text-cream}
+.input{@apply w-full rounded-xl border border-beige bg-cream px-4 py-3 outline-none focus:border-sage}
