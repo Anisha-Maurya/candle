@@ -9,7 +9,7 @@ export default function Navbar() {
   const links = [['/', 'Home'], ['/shop', 'Shop'], ['/shop?cat=gifts', 'Gifts'], ['/story', 'Our Story']]
   const acct = user ? [['/profile', 'Account'], ...(isAdmin ? [['/admin', 'Admin']] : [])] : [['/login', 'Login']]
   const search = e => { e.preventDefault(); nav(`/shop?q=${encodeURIComponent(q)}`); setMenu(false) }
-  return (<header className={`sticky top-0 z-40 border-b transition ${scrolled ? 'bg-ivory/95 backdrop-blur border-beige' : 'bg-ivory border-transparent'}`}>
+  return (<header className={`sticky top-0 z-40 border-b bg-ivory transition-shadow ${scrolled ? 'border-beige shadow-md' : 'border-transparent'}`}>
     <div className="max-w-7xl mx-auto px-4 h-16 flex items-center justify-between gap-4">
       <Link to="/" className="font-serif text-2xl italic">Lumière</Link>
       <nav className="hidden md:flex gap-8 text-sm">{links.map(([to, t]) => <NavLink key={t} to={to} className="hover:text-sage">{t}</NavLink>)}</nav>
