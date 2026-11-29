@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom'
 import { getProducts, getCategories, getContent } from '../services/api'
 import ProductCard from '../components/ProductCard'
 import Testimonials from '../components/Testimonials'
+import GiftSection from '../components/GiftSection'
 import StorySection from "../components/StorySection";
 export default function Home() {
   const [products, setP] = useState(null), [cats, setC] = useState([]), [content, setContent] = useState({}), [err, setErr] = useState('')
@@ -27,6 +28,7 @@ export default function Home() {
       {!products && !err && <p>Loading…</p>}
       {products?.length === 0 && <p>No products yet. Add some in Supabase.</p>}
       <div className="grid grid-cols-2 lg:grid-cols-4 2xl:grid-cols-5 gap-4 md:gap-6">{products?.filter(p => p.is_new).slice(0, 5).map(p => <ProductCard key={p.id} p={p} />)}</div></section>
+            <GiftSection />
             <StorySection data={content.story} />
         <Testimonials items={content.testimonials} />
   </>)
